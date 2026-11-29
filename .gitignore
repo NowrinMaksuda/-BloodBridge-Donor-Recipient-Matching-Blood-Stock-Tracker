@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+
+# Local Firebase credentials and environment files
+client/.env
+server/.env
+**/*service-account*.json
